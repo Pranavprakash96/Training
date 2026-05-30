@@ -1,0 +1,14 @@
+{
+  "name": "welbeck-pricing",
+  "version": "1.0.0",
+  "description": "OneWelbeck Pricing Ticket Management System",
+  "scripts": {
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && node server.js",
+    "frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
