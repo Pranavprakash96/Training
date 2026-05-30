@@ -2,3 +2,4 @@ node_modules/
 dist/
 health.db
 *.db
+welbeck-pricing.zip
